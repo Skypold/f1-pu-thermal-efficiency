@@ -1,5 +1,7 @@
 # F1 power unit: what is thermal efficiency worth?
 
+[![live demo](https://img.shields.io/badge/live-demo-e10600?style=flat-square)](https://skypold.github.io/f1-pu-thermal-efficiency/dashboard/) ![MIT](https://img.shields.io/badge/licence-MIT-blue?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white) [![FastF1](https://img.shields.io/badge/data-FastF1-ff8000?style=flat-square)](https://github.com/theOehrly/Fast-F1) ![No build](https://img.shields.io/badge/HTML-single%20file%2C%20no%20build-555?style=flat-square)
+
 Fuel flow in Formula 1 is capped, so the only way to get more power from the same fuel is to burn it more efficiently. This project models how much power, and how much lap time, one point of internal combustion engine (ICE) thermal efficiency is worth, under the 2014–2025 rules (100 kg/h fuel mass flow) and the 2026 rules (3,000 MJ/h fuel energy flow, 350 kW MGU-K).
 
 **[▶ Open the interactive dashboard](https://skypold.github.io/f1-pu-thermal-efficiency/dashboard/)**: move the inputs and every chart, figure and table updates live. One self-contained HTML file, no build, no library.
@@ -80,3 +82,14 @@ Open `dashboard/index.html` in any browser. Its JavaScript engine reproduces the
 ## Author
 
 Paul-Émile Ducatel, industrial engineer (EILCO). Built as part of a learning path towards race strategy and performance engineering. Licence: MIT.
+
+<!-- portfolio -->
+## Other F1 projects
+
+- [Pit Wall Strategy](https://github.com/Skypold/pit-wall-strategy) · race strategy simulator calibrated on the 2026 season
+- [Race Engineer](https://github.com/Skypold/f1-race-engineer) · 2026 session replay, pit stops, strategy and analyst
+- [Prediction from free practice](https://github.com/Skypold/f1-prediction-essais-libres) · qualifying and race prediction from FP1–FP3 (in French)
+- [Braking Lab](https://github.com/Skypold/f1-braking-lab) · two drivers' braking compared corner by corner
+- [Twin Garage](https://github.com/Skypold/f1-twin-garage) · 3D garage for an F1 2026 digital twin
+- [Ride Height vs Plank Wear](https://github.com/Skypold/f1-ride-height-plank) · ground effect, ride height and plank wear model
+- [Pit Wall Télémétrie](https://github.com/Skypold/pitwall-releases) · simracing telemetry app for AC EVO, F1 25 and Forza Horizon 6
